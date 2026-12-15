@@ -12,4 +12,4 @@
 - [Belum ada]
 
 ## Decision Log (Agar AI Tidak Mengulang Saran Lama)
-- **[YYYY-MM-DD]:** [Keputusan teknis singkat + alasannya]
+- **2026-12-15:** Repo dijadikan GitHub *template* (`is_template`), tambah `LICENSE` MIT, `.gitattributes` (`eol=lf`), dan perluas `.gitignore` ke `.env*` + `!.env.example`.
